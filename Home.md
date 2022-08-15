@@ -1,0 +1,1 @@
+La comunicacion y el trabajo en grupo fue practicamente nula. El scrum master tuvo problemas para poder seguir el ritmo de la cursada. Con mi poco conocimiento pude hacer lo que pude, sumado tambien a las dificultades de la tecnicatura. 
